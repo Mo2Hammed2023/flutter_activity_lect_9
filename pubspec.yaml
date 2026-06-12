@@ -1,0 +1,30 @@
+name: e_commerce_flutter_application
+description: "E-Commerce App with Provider"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  http: ^1.1.0
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Add all your local images here
+  assets:  # ✅ يجب أن تكون محاذية تحت flutter بمسافتين
+    - assets/images/placeholder.jpg
+    - assets/images/electronics/
+    - assets/images/clothing/
+    - assets/images/books/

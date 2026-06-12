@@ -1,0 +1,118 @@
+import '../models/product.dart';
+
+// بيانات تجريبية للمنتجات - using local images
+final List<Product> sampleProducts = [
+  // Electronics
+  const Product(
+    id: '1',
+    name: 'سماعات لاسلكية ايربودز برو',
+    description: 'سماعات لاسلكية عالية الجودة مع خاصية إلغاء الضوضاء النشطة، عمر بطارية طويل يصل إلى 24 ساعة، تقنية بلوتوث 5.0، صوت نقي وبيس عميق. مناسبة للرياضة والمكالمات اليومية.',
+    price: 599.99,
+    imagePath: 'assets/images/electronics/headphones.jpg',
+    category: 'إلكترونيات',
+    categoryId: 'electronics',
+  ),
+  const Product(
+    id: '2',
+    name: 'ساعة ذكية ابل ووتش',
+    description: 'ساعة ذكية متطورة تقيس معدل ضربات القلب ونسبة الأكسجين في الدم، مقاومة للماء حتى 50 متر، شاشة ريتينا جميلة، تدعم الاتصال الخلوي والواي فاي، متتبعة للنشاط الرياضي اليومي.',
+    price: 1299.99,
+    imagePath: 'assets/images/electronics/smartwatch.jpg',
+    category: 'إلكترونيات',
+    categoryId: 'electronics',
+  ),
+  const Product(
+    id: '3',
+    name: 'لابتوب ماك بوك برو',
+    description: 'لابتوب احترافي بشاشة ريتينا مقاس 14 بوصة، معالج M3 قوي، ذاكرة 16 جيجابايت، تخزين 512 جيجابايت، بطارية تدوم طوال اليوم، مناسب للمبرمجين والمصممين والمبدعين.',
+    price: 4999.99,
+    imagePath: 'assets/images/electronics/laptop.jpg',
+    category: 'إلكترونيات',
+    categoryId: 'electronics',
+  ),
+  const Product(
+    id: '10',
+    name: 'شاحن لاسلكي سريع',
+    description: 'شاحن لاسلكي سريع بقوة 15 واط، متوافق مع جميع أجهزة الايفون والاندرويد التي تدعم الشحن اللاسلكي، تصميم أنيق مطابق لمعايير السلامة، شحن آمن وسريع.',
+    price: 129.99,
+    imagePath: 'assets/images/electronics/charger.jpg',
+    category: 'إلكترونيات',
+    categoryId: 'electronics',
+  ),
+  
+  // Clothing
+  const Product(
+    id: '4',
+    name: 'قميص قطني كلاسيكي',
+    description: 'قميص رجالي مصنوع من قطن 100% ناعم ومريح، تصميم كلاسيكي بأزرار، مناسب للمناسبات الرسمية والعمل، متوفر بألوان متعددة، جودة عالية تدوم طويلاً.',
+    price: 159.99,
+    imagePath: 'assets/images/clothing/shirt.jpg',
+    category: 'ملابس',
+    categoryId: 'clothing',
+  ),
+  const Product(
+    id: '5',
+    name: 'حذاء رياضي جري',
+    description: 'حذاء رياضي خفيف الوزن مزود بتقنية توسيد ممتازة للراحة أثناء الجري، نعل خارجي مطاطي مضاد للانزلاق، تهوية جيدة للقدم، مناسب للصالات الرياضية والماراثونات.',
+    price: 299.99,
+    imagePath: 'assets/images/clothing/shoes.jpg',
+    category: 'ملابس',
+    categoryId: 'clothing',
+  ),
+  const Product(
+    id: '6',
+    name: 'جاكيت شتوي ثقيل',
+    description: 'جاكيت شتوي مقاوم للماء والرياح، مبطن بالفلينكس للحفاظ على حرارة الجسم، مزود بغطاء رأس كبير، جيوب متعددة، مناسب للأجواء الباردة والتزلج.',
+    price: 459.99,
+    imagePath: 'assets/images/clothing/jacket.jpg',
+    category: 'ملابس',
+    categoryId: 'clothing',
+  ),
+  const Product(
+    id: '11',
+    name: 'بنطلون جينز كلاسيك',
+    description: 'بنطلون جينز بقصة مستقيمة، مصنوع من قماش الدنيم المتين، جيوب أمامية وخلفية، مناسب للارتداء اليومي، متوفر بجميع المقاسات، لون أزرق كلاسيكي.',
+    price: 199.99,
+    imagePath: 'assets/images/clothing/jeans.jpg',
+    category: 'ملابس',
+    categoryId: 'clothing',
+  ),
+  
+  // Books
+  const Product(
+    id: '7',
+    name: 'كتاب أتوميك هابيتس',
+    description: 'كتاب تطوير الذات الأكثر مبيعاً، يشرح كيفية بناء عادات جيدة والتخلص من العادات السيئة من خلال تغييرات صغيرة، يقدم استراتيجيات عملية لتطوير الذات وتحسين الإنتاجية.',
+    price: 89.99,
+    imagePath: 'assets/images/books/atomic_habits.jpg',
+    category: 'كتب',
+    categoryId: 'books',
+  ),
+  const Product(
+    id: '8',
+    name: 'رواية مئة عام من العزلة',
+    description: 'رواية خالدة للكاتب غابرييل غارسيا ماركيز، حاصلة على جائزة نوبل، تحكي قصة عائلة بوينديا عبر سبعة أجيال، مزيج من الواقعية السحرية والتاريخ والأسطورة.',
+    price: 79.99,
+    imagePath: 'assets/images/books/hundred_years.jpg',
+    category: 'كتب',
+    categoryId: 'books',
+  ),
+  const Product(
+    id: '9',
+    name: 'كتاب نظافة المال',
+    description: 'كتاب في مجال المال والأعمال يقدم مفاهيم مالية مبسطة، يساعدك على تحقيق الحرية المالية وإدارة أموالك بذكاء، استراتيجيات لزيادة الثروة وتحقيق الاستقلال المالي.',
+    price: 99.99,
+    imagePath: 'assets/images/books/rich_dad.jpg',
+    category: 'كتب',
+    categoryId: 'books',
+  ),
+  const Product(
+    id: '12',
+    name: 'كتاب العادات السبع',
+    description: 'كتاب تنمية بشرية عالمي يستعرض 7 عادات للأشخاص الأكثر فعالية، يقدم مبادئ للنمو الشخصي والمهني، يساعدك على تحقيق أهدافك وبناء شخصية قوية ومتوازنة.',
+    price: 109.99,
+    imagePath: 'assets/images/books/seven_habits.jpg',
+    category: 'كتب',
+    categoryId: 'books',
+  ),
+];
